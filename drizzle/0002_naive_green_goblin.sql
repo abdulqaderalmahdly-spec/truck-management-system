@@ -1,0 +1,2 @@
+ALTER TABLE `auditLog` MODIFY COLUMN `actionTime` datetime NOT NULL DEFAULT '2025-11-01 14:22:55.065';--> statement-breakpoint
+ALTER TABLE `driverLedger` MODIFY COLUMN `date` datetime NOT NULL DEFAULT '2025-11-01 14:22:55.064';

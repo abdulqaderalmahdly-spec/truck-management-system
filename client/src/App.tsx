@@ -4,13 +4,27 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import Dashboard from "./pages/Dashboard";
+import Trucks from "./pages/Trucks";
+import Drivers from "./pages/Drivers";
+import Shipments from "./pages/Shipments";
+import Maintenance from "./pages/Maintenance";
+import Reports from "./pages/Reports";
+import AuditLog from "./pages/AuditLog";
 import Home from "./pages/Home";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"\\"} component={Home} />
+      <Route path="/dashboard" component={Dashboard} />
+      <Route path="/trucks" component={Trucks} />
+      <Route path="/drivers" component={Drivers} />
+      <Route path="/shipments" component={Shipments} />
+      <Route path="/maintenance" component={Maintenance} />
+      <Route path="/reports" component={Reports} />
+      <Route path="/audit-log" component={AuditLog} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
